@@ -11,7 +11,7 @@ gem 'pg', '~> 1.1'
 gem 'puma', '>= 5.0'
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem 'propshaft'
-gem 'rails', '~> 8.0.2'
+gem 'rails', '~> 8.0.3'
 gem 'stimulus-rails'
 gem 'turbo-rails'
 
