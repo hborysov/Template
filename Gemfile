@@ -61,7 +61,7 @@ group :development, :test do
   gem 'pry-rails'
 
   gem 'dotenv-rails'
-  gem 'rubocop', '~> 1.48', require: false
+  gem 'rubocop', '~> 1.81', require: false
   gem 'rubocop-i18n', require: false
   gem 'rubocop-performance', require: false
   gem 'rubocop-rails', require: false
